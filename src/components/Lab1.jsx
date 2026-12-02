@@ -2,8 +2,8 @@ import React from "react";
 
 function Lab1({ studentProfile, friends }) {
       return (
-            <div style={{ minHeight: "100vh", display: "flex", justifyContent: "center", alignItems: "center" }}>
-                  <div style={{ padding: "20px", width: "450px", border: "1px solid #ddd", borderRadius: "10px" }}>
+            <div style={{  display: "flex", justifyContent: "center" }}>
+                  <div style={{ padding: "20px", width: "450px", border: "1px solid", borderRadius: "10px" }}>
                   <div style={{ display: "flex", alignItems: "center", gap: "12px" }}>
                         <img
                               src={studentProfile.avatar}
