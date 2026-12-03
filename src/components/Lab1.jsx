@@ -30,7 +30,7 @@ function Lab1({ studentProfile, friends }) {
                               {studentProfile.hobbies.map((hobby) => (
                                     <span
                                           key={hobby}
-                                          style={{ padding: "4px 10px", backgroundColor: "#eee", borderRadius: "12px" }}
+                                          style={{ padding: "4px 10px", backgroundColor: "#e3d8d8", borderRadius: "12px" }}
                                     >
                                           {hobby}
                                     </span>
@@ -38,14 +38,15 @@ function Lab1({ studentProfile, friends }) {
                         </div>
                   </div>
 
-                  <div style={{ marginTop: "20px" }}>
-                        <div style={{ marginBottom: "20px" }}>Total Friends: {friends.length}</div>
+                  <div styles={{ marginTop: "20px" }}>
+                        <h3></h3>
+                        <div style={{ marginBottom: "20px" }}>Total Friends: {friends.filter((c) => c.isFollowing).length}</div>
                         {friends.map((friend) => (
                               <div
                                     key={friend.id}
                                     style={{ display: "flex", alignItems: "center", gap: "12px", marginBottom: "8px" }}
                               >
-                                    <span>{friend.name} - {friend.age} - {friend.address}</span>
+                                    <span>{friend.name} - {friend.age} - {friend.age == "20" ? "ban tot":"ban deu"}</span>
                                     <button
                                           style={{
                                                 padding: "4px 12px",
